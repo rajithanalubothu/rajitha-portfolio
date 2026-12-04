@@ -398,7 +398,22 @@ and Manual Testing fundamentals.
 </p>
 
 <a class="btn" href="#projects">Explore My Work</a>
-<a class="btn btn-outline" href="#voice">🎙️ Listen to My Introduction</a>
+<div class="hero-voice">
+    <h3>🎙️ Listen to My Introduction</h3>
+
+    <select id="voiceSelect">
+        <option value="">Select English Voice</option>
+    </select>
+
+    <div class="voice-buttons">
+        <button onclick="speakIntro()">▶ Listen</button>
+        <button onclick="pauseIntro()">⏸ Pause</button>
+        <button onclick="resumeIntro()">▶ Resume</button>
+        <button onclick="stopIntro()">⏹ Stop</button>
+    </div>
+
+    <p id="voiceStatus">Ready to introduce myself.</p>
+</div>
 
 <p>📍 Nellore, Andhra Pradesh | Open to Work</p>
 <p><a class="btn" href="Resume.pdf" download>⬇ Download Resume</a></p>
@@ -574,25 +589,7 @@ for web application features. Add actual test documents here as you complete the
 </div>
 </section>
 
-<section id="voice">
-<div class="container">
-<h2 class="section-title">Voice Introduction</h2>
-<p class="section-sub">Listen to my professional introduction</p>
-<div class="card voice-box">
-<p>Select a voice and click Listen to hear my introduction.</p>
-<select id="voiceSelect" aria-label="Choose introduction voice">
-<option value="">Loading voices...</option>
-</select>
-<div>
-<button type="button" onclick="speakIntro()">🎙️ Listen</button>
-<button type="button" onclick="pauseIntro()">⏸ Pause</button>
-<button type="button" onclick="resumeIntro()">▶ Resume</button>
-<button type="button" onclick="stopIntro()">⏹ Stop</button>
-</div>
-<p id="voiceStatus" role="status" aria-live="polite">Loading available voices...</p>
-</div>
-</div>
-</section>
+
 
 <section id="ai">
 <div class="container">
