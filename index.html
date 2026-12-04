@@ -18,27 +18,32 @@
     --text:#f5f3ff;
     --muted:#b8b5ce;
 }
+
 * {
     margin:0;
     padding:0;
     box-sizing:border-box;
     scroll-behavior:smooth;
 }
+
 body {
     font-family:Inter,Arial,sans-serif;
     background:var(--bg);
     color:var(--text);
     line-height:1.7;
 }
+
 a {
     text-decoration:none;
     color:inherit;
 }
+
 .container {
     width:90%;
     max-width:1150px;
     margin:auto;
 }
+
 nav {
     position:sticky;
     top:0;
@@ -47,6 +52,7 @@ nav {
     border-bottom:1px solid #292443;
     backdrop-filter:blur(15px);
 }
+
 .nav-inner {
     min-height:72px;
     display:flex;
@@ -54,23 +60,28 @@ nav {
     justify-content:space-between;
     gap:20px;
 }
+
 .logo {
     font-size:25px;
     font-weight:800;
     color:#c084fc;
 }
+
 .nav-links {
     display:flex;
     gap:20px;
     flex-wrap:wrap;
 }
+
 .nav-links a {
     font-size:13px;
     color:var(--muted);
 }
+
 .nav-links a:hover {
     color:#c084fc;
 }
+
 .hero {
     min-height:650px;
     display:grid;
@@ -79,6 +90,7 @@ nav {
     gap:40px;
     padding:80px 0;
 }
+
 .tag {
     display:inline-block;
     padding:8px 15px;
@@ -88,26 +100,31 @@ nav {
     font-size:12px;
     margin-bottom:20px;
 }
+
 h1 {
     font-size:clamp(38px,6vw,65px);
     line-height:1.15;
     margin-bottom:20px;
 }
+
 .gradient {
     background:linear-gradient(90deg,#c084fc,#38bdf8);
     -webkit-background-clip:text;
     color:transparent;
 }
+
 .hero p {
     color:var(--muted);
     max-width:650px;
     margin:15px 0;
 }
+
 .role {
     font-size:19px;
     color:#c4b5fd;
     font-weight:700;
 }
+
 .btn {
     display:inline-block;
     padding:12px 22px;
@@ -119,10 +136,12 @@ h1 {
     border:0;
     cursor:pointer;
 }
+
 .btn-outline {
     background:transparent;
     border:1px solid #a855f7;
 }
+
 .hero-card {
     background:var(--card);
     padding:30px;
@@ -130,6 +149,7 @@ h1 {
     border:1px solid #39305d;
     text-align:center;
 }
+
 .avatar {
     width:270px;
     height:270px;
@@ -140,35 +160,43 @@ h1 {
     border:3px solid #a855f7;
     box-shadow:0 0 55px #9333ea66;
 }
+
 .avatar img {
     width:100%;
     height:100%;
     object-fit:cover;
 }
+
 .hero-card h3 {
     margin-top:20px;
 }
+
 .hero-card p {
     font-size:13px;
 }
+
 section {
     padding:75px 0;
 }
+
 .section-title {
     text-align:center;
     font-size:34px;
     margin-bottom:10px;
 }
+
 .section-sub {
     text-align:center;
     color:var(--muted);
     margin-bottom:38px;
 }
+
 .grid {
     display:grid;
     grid-template-columns:repeat(2,1fr);
     gap:22px;
 }
+
 .card {
     background:linear-gradient(145deg,#191630,#111024);
     border:1px solid #30294b;
@@ -176,37 +204,45 @@ section {
     padding:25px;
     transition:.3s;
 }
+
 .card:hover {
     transform:translateY(-5px);
     border-color:#a855f7;
 }
+
 .card h3 {
     color:#d8b4fe;
     margin-bottom:12px;
 }
+
 .card p,.card li {
     color:var(--muted);
     font-size:14px;
 }
+
 .card ul {
     padding-left:20px;
 }
+
 .skills-grid {
     display:grid;
     grid-template-columns:repeat(3,1fr);
     gap:18px;
 }
+
 .skill {
     background:#191630;
     border:1px solid #30294b;
     padding:20px;
     border-radius:13px;
 }
+
 .skill h3 {
     color:#c084fc;
     font-size:16px;
     margin-bottom:12px;
 }
+
 .skill span {
     display:inline-block;
     background:#292044;
@@ -216,53 +252,78 @@ section {
     font-size:12px;
     margin:4px 3px;
 }
+
 .project-number {
     font-size:13px;
     color:#38bdf8;
     margin-bottom:8px;
 }
+
 .project-link {
     display:inline-block;
     color:#38bdf8;
     margin-top:12px;
     font-size:14px;
 }
-.voice-box {
-    text-align:center;
-    max-width:750px;
-    margin:auto;
+
+/* HOME VOICE INTRODUCTION */
+
+.hero-voice {
+    margin-top:25px;
+    padding:20px;
+    background:linear-gradient(145deg,#191630,#111024);
+    border:1px solid #7541a9;
+    border-radius:15px;
+    max-width:600px;
 }
-.voice-box select {
+
+.hero-voice h3 {
+    color:#d8b4fe;
+    margin-bottom:12px;
+    font-size:18px;
+}
+
+.hero-voice select {
+    width:100%;
+    max-width:400px;
     padding:12px;
     background:#201a3a;
     color:white;
     border:1px solid #7145a5;
     border-radius:8px;
-    width:100%;
-    max-width:400px;
-    margin:15px 0;
+    margin:10px 0;
 }
-.voice-box button {
-    padding:11px 17px;
+
+.voice-buttons {
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+}
+
+.voice-buttons button {
+    padding:10px 14px;
     border-radius:8px;
     border:1px solid #7541a9;
-    margin:5px;
     background:#7836bd;
     color:white;
     cursor:pointer;
 }
-.voice-box button:hover {
+
+.voice-buttons button:hover {
     background:#9333ea;
 }
-#voiceStatus {
+
+.hero-voice #voiceStatus {
     color:#c4b5fd;
-    margin-top:18px;
-    font-size:14px;
+    margin-top:12px;
+    font-size:13px;
 }
+
 .chatbox {
     max-width:700px;
     margin:auto;
 }
+
 .chat-messages {
     background:#100e20;
     border:1px solid #39305d;
@@ -273,24 +334,29 @@ section {
     overflow-y:auto;
     margin-bottom:15px;
 }
+
 .message {
     padding:10px 13px;
     border-radius:9px;
     margin:9px 0;
     font-size:14px;
 }
+
 .bot {
     background:#25203e;
     color:#e9d5ff;
 }
+
 .user {
     background:#30205b;
     text-align:right;
 }
+
 .chat-form {
     display:flex;
     gap:10px;
 }
+
 .chat-form input {
     flex:1;
     min-width:0;
@@ -300,6 +366,7 @@ section {
     border:1px solid #49376b;
     color:white;
 }
+
 .chat-form button {
     padding:12px 20px;
     background:#9333ea;
@@ -308,9 +375,11 @@ section {
     border-radius:8px;
     cursor:pointer;
 }
+
 .contact {
     text-align:center;
 }
+
 .contact-links {
     display:flex;
     justify-content:center;
@@ -318,12 +387,14 @@ section {
     flex-wrap:wrap;
     margin-top:25px;
 }
+
 .contact-links a {
     padding:12px 18px;
     border:1px solid #7541a9;
     border-radius:9px;
     color:#ddd6fe;
 }
+
 footer {
     text-align:center;
     padding:25px;
@@ -331,28 +402,44 @@ footer {
     border-top:1px solid #292443;
     font-size:13px;
 }
+
 @media(max-width:800px) {
     .hero {
         grid-template-columns:1fr;
         text-align:center;
     }
+
     .hero p {
         margin:15px auto;
     }
+
     .grid,.skills-grid {
         grid-template-columns:1fr;
     }
+
     .nav-inner {
         padding:15px 0;
         flex-direction:column;
     }
+
     .nav-links {
         justify-content:center;
         gap:12px;
     }
+
     .avatar {
         width:210px;
         height:210px;
+    }
+
+    .hero-voice {
+        margin-left:auto;
+        margin-right:auto;
+        text-align:center;
+    }
+
+    .voice-buttons {
+        justify-content:center;
     }
 }
 </style>
@@ -370,7 +457,6 @@ footer {
 <a href="#testing">Testing</a>
 <a href="#projects">Projects</a>
 <a href="#office">Office</a>
-<a href="#voice">Voice</a>
 <a href="#ai">AI Chat</a>
 <a href="#contact">Contact</a>
 </div>
@@ -379,11 +465,18 @@ footer {
 
 <main>
 
+<!-- HOME -->
+
 <section class="container hero" id="home">
+
 <div>
+
 <div class="tag">WELCOME TO MY DIGITAL WORLD</div>
+
 <p>Hello, I'm</p>
+
 <h1>Rajitha <span class="gradient">Nalubothu</span></h1>
+
 <div class="role">Web Developer | Aspiring QA Tester</div>
 
 <p>
@@ -398,25 +491,34 @@ and Manual Testing fundamentals.
 </p>
 
 <a class="btn" href="#projects">Explore My Work</a>
+
+<!-- VOICE INTRODUCTION IN HOME -->
+
 <div class="hero-voice">
-    <h3>🎙️ Listen to My Introduction</h3>
 
-    <select id="voiceSelect">
-        <option value="">Select English Voice</option>
-    </select>
+<h3>🎙️ Listen to My Introduction</h3>
 
-    <div class="voice-buttons">
-        <button onclick="speakIntro()">▶ Listen</button>
-        <button onclick="pauseIntro()">⏸ Pause</button>
-        <button onclick="resumeIntro()">▶ Resume</button>
-        <button onclick="stopIntro()">⏹ Stop</button>
-    </div>
+<select id="voiceSelect">
+<option value="">Loading English Voices...</option>
+</select>
 
-    <p id="voiceStatus">Ready to introduce myself.</p>
+<div class="voice-buttons">
+<button type="button" onclick="speakIntro()">▶ Listen</button>
+<button type="button" onclick="pauseIntro()">⏸ Pause</button>
+<button type="button" onclick="resumeIntro()">▶ Resume</button>
+<button type="button" onclick="stopIntro()">⏹ Stop</button>
+</div>
+
+<p id="voiceStatus">Ready to introduce myself.</p>
+
 </div>
 
 <p>📍 Nellore, Andhra Pradesh | Open to Work</p>
-<p><a class="btn" href="Resume.pdf" download>⬇ Download Resume</a></p>
+
+<p>
+<a class="btn" href="Resume.pdf" download>⬇ Download Resume</a>
+</p>
+
 </div>
 
 <div class="hero-card">
@@ -426,13 +528,19 @@ and Manual Testing fundamentals.
 <h3>Developer & QA Tester</h3>
 <p>Building websites. Testing quality. Learning every day.</p>
 </div>
+
 </section>
+
+<!-- ABOUT -->
 
 <section id="about">
 <div class="container">
+
 <h2 class="section-title">About Me</h2>
 <p class="section-sub">My journey in Web Development and Software Testing</p>
+
 <div class="grid">
+
 <div class="card">
 <h3>Who I Am</h3>
 <p>
@@ -442,6 +550,7 @@ with 78%. I am interested in web development, software quality assurance
 and building useful applications.
 </p>
 </div>
+
 <div class="card">
 <h3>Internship – Optimus IT Solutions</h3>
 <p><b>Web Development Intern | April 2026 – August 2026</b></p>
@@ -450,41 +559,65 @@ Worked on PHP and MySQL web application development, product management,
 billing modules, database operations and CRUD functionality.
 </p>
 </div>
+
 </div>
 </div>
 </section>
+
+<!-- SKILLS -->
 
 <section id="skills">
 <div class="container">
+
 <h2 class="section-title">Technical Skills</h2>
 <p class="section-sub">Technologies and tools I have worked with</p>
+
 <div class="skills-grid">
+
 <div class="skill">
 <h3>💻 Web Development</h3>
-<span>PHP</span><span>MySQL</span><span>HTML5</span>
-<span>CSS3</span><span>JavaScript</span><span>Bootstrap 5</span>
+<span>PHP</span>
+<span>MySQL</span>
+<span>HTML5</span>
+<span>CSS3</span>
+<span>JavaScript</span>
+<span>Bootstrap 5</span>
 </div>
+
 <div class="skill">
 <h3>🧪 Software Testing</h3>
-<span>Manual Testing Basics</span><span>Test Cases</span>
-<span>Test Scenarios</span><span>Functional Testing Basics</span>
-<span>Bug Reporting Basics</span><span>SDLC / STLC</span>
+<span>Manual Testing Basics</span>
+<span>Test Cases</span>
+<span>Test Scenarios</span>
+<span>Functional Testing Basics</span>
+<span>Bug Reporting Basics</span>
+<span>SDLC / STLC</span>
 </div>
+
 <div class="skill">
 <h3>🛠 Tools & Programming</h3>
-<span>Git & GitHub</span><span>VS Code</span>
-<span>XAMPP</span><span>Basic Java</span><span>Basic Python</span>
+<span>Git & GitHub</span>
+<span>VS Code</span>
+<span>XAMPP</span>
+<span>Basic Java</span>
+<span>Basic Python</span>
 <span>SQL Basics</span>
 </div>
+
 </div>
 </div>
 </section>
 
+<!-- TESTING -->
+
 <section id="testing">
 <div class="container">
+
 <h2 class="section-title">Software Testing Knowledge</h2>
 <p class="section-sub">My learning areas in Quality Assurance</p>
+
 <div class="grid">
+
 <div class="card">
 <h3>Manual Testing</h3>
 <ul>
@@ -495,6 +628,7 @@ billing modules, database operations and CRUD functionality.
 <li>Smoke and regression testing basics</li>
 </ul>
 </div>
+
 <div class="card">
 <h3>Software Quality Process</h3>
 <ul>
@@ -505,25 +639,34 @@ billing modules, database operations and CRUD functionality.
 <li>Basic SQL queries for data verification</li>
 </ul>
 </div>
+
 </div>
+
 <p class="section-sub" style="margin-top:20px">
 These are learning-level skills. I am continuously improving my practical testing knowledge.
 </p>
+
 </div>
 </section>
 
+<!-- PROJECTS -->
+
 <section id="projects">
 <div class="container">
+
 <h2 class="section-title">My Projects</h2>
 <p class="section-sub">Development and academic projects</p>
+
 <div class="grid">
 
 <div class="card">
 <div class="project-number">PROJECT 01 · WEB DEVELOPMENT</div>
 <h3>Jewellery Shop Management System</h3>
 <p><b>PHP, MySQL, HTML, CSS, Bootstrap, JavaScript</b></p>
-<p>A web application with product management, supplier details, purchases,
-sales, billing, stock management, login and CRUD operations.</p>
+<p>
+A web application with product management, supplier details, purchases,
+sales, billing, stock management, login and CRUD operations.
+</p>
 <a class="project-link" href="https://github.com/rajithanalubothu/jewellery-shop-management-system" target="_blank" rel="noopener">View on GitHub ↗</a>
 </div>
 
@@ -531,16 +674,20 @@ sales, billing, stock management, login and CRUD operations.</p>
 <div class="project-number">PROJECT 02 · DIGITAL DESIGN</div>
 <h3>32-bit Vedic Multiplier</h3>
 <p><b>Verilog HDL, Digital Design, Vivado</b></p>
-<p>Designed a high-speed 32-bit Vedic Multiplier using the
-Urdhva-Tiryakbhyam method as an academic ECE project.</p>
+<p>
+Designed a high-speed 32-bit Vedic Multiplier using the
+Urdhva-Tiryakbhyam method as an academic ECE project.
+</p>
 </div>
 
 <div class="card">
 <div class="project-number">PROJECT 03 · WEB DEVELOPMENT</div>
 <h3>Personal Portfolio Website</h3>
 <p><b>HTML, CSS, JavaScript</b></p>
-<p>A responsive portfolio presenting my profile, development skills,
-testing knowledge, projects and contact details.</p>
+<p>
+A responsive portfolio presenting my profile, development skills,
+testing knowledge, projects and contact details.
+</p>
 <a class="project-link" href="#home">View Portfolio ↗</a>
 </div>
 
@@ -548,54 +695,70 @@ testing knowledge, projects and contact details.</p>
 <div class="project-number">PROJECT 04 · PLANNED</div>
 <h3>Office Tools App</h3>
 <p><b>HTML, CSS, JavaScript</b></p>
-<p>A planned utility application combining a calculator, to-do list
-and expense tracker for everyday productivity.</p>
+<p>
+A planned utility application combining a calculator, to-do list
+and expense tracker for everyday productivity.
+</p>
 </div>
 
 <div class="card">
 <div class="project-number">PROJECT 05 · TESTING PRACTICE</div>
 <h3>Web Application Testing Practice</h3>
 <p><b>Manual Testing, Test Cases, Bug Reports</b></p>
-<p>Practice area for preparing test scenarios, test cases and bug reports
-for web application features. Add actual test documents here as you complete them.</p>
+<p>
+Practice area for preparing test scenarios, test cases and bug reports
+for web application features. Add actual test documents here as you complete them.
+</p>
 </div>
 
 </div>
 </div>
 </section>
 
+<!-- OFFICE SKILLS -->
+
 <section id="office">
 <div class="container">
+
 <h2 class="section-title">Office Skills</h2>
 <p class="section-sub">MS Office and Data Entry Knowledge</p>
+
 <div class="grid">
+
 <div class="card">
 <h3>MS Excel</h3>
 <p>Data entry, formatting, basic formulas, VLOOKUP and Pivot Table fundamentals.</p>
 </div>
+
 <div class="card">
 <h3>MS Word</h3>
 <p>Resume creation, letters, application forms, table creation and document formatting.</p>
 </div>
+
 <div class="card">
 <h3>Typing & Data Entry</h3>
 <p>Typing speed: 30 WPM. Email handling, simple presentations and data management.</p>
 </div>
+
 <div class="card">
 <h3>Communication</h3>
 <p>Telugu and English communication. Interested in learning and teamwork.</p>
 </div>
+
 </div>
 </div>
 </section>
 
-
+<!-- AI CHAT -->
 
 <section id="ai">
 <div class="container">
+
 <h2 class="section-title">Ask My Portfolio Assistant</h2>
 <p class="section-sub">Ask about my skills, education, projects and experience</p>
+
 <div class="chatbox">
+
 <div class="chat-messages" id="messages">
 <div class="message bot">
 Hi! Welcome. I am Rajitha's portfolio assistant.
@@ -603,25 +766,33 @@ Ask me about her Web Development, Software Testing,
 education, internship or projects.
 </div>
 </div>
+
 <div class="chat-form">
 <input id="question" type="text" placeholder="Ask something about Rajitha..." aria-label="Ask a question">
 <button type="button" onclick="sendMessage()">Send</button>
 </div>
+
 </div>
 </div>
 </section>
 
+<!-- CONTACT -->
+
 <section id="contact">
 <div class="container contact">
+
 <h2 class="section-title">Let's Work Together</h2>
 <p class="section-sub">Open to Web Developer and QA Tester opportunities</p>
+
 <p>📍 Nellore, Andhra Pradesh, India</p>
+
 <div class="contact-links">
 <a href="mailto:rajithanalubothu@gmail.com">✉ Email Me</a>
 <a href="https://github.com/rajithanalubothu" target="_blank" rel="noopener">GitHub</a>
 <a href="https://www.linkedin.com/in/nalubothurajitha/" target="_blank" rel="noopener">LinkedIn</a>
 <a href="Resume.pdf" download>⬇ Download Resume</a>
 </div>
+
 </div>
 </section>
 
@@ -668,6 +839,7 @@ function loadVoices() {
     if (!voiceSelect) return;
 
     const previousValue = voiceSelect.value;
+
     voiceSelect.innerHTML = "";
 
     if (availableVoices.length === 0) {
@@ -705,7 +877,9 @@ function loadVoices() {
         voiceSelect.value = String(english);
     }
 
-    voiceStatus.textContent = "Voices ready. Click Listen to start.";
+    if (voiceStatus) {
+        voiceStatus.textContent = "Voices ready. Click Listen to start.";
+    }
 }
 
 function speakIntro() {
@@ -717,7 +891,6 @@ function speakIntro() {
     loadVoices();
 
     const synth = window.speechSynthesis;
-
     synth.cancel();
 
     const speech = new SpeechSynthesisUtterance(intro);
