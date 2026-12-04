@@ -135,13 +135,15 @@ h1 {
     height:270px;
     border-radius:50%;
     margin:auto;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-size:115px;
+    overflow:hidden;
     background:radial-gradient(circle,#56318b,#17132e 70%);
     border:3px solid #a855f7;
     box-shadow:0 0 55px #9333ea66;
+}
+.avatar img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
 }
 .hero-card h3 {
     margin-top:20px;
@@ -227,6 +229,8 @@ section {
 }
 .voice-box {
     text-align:center;
+    max-width:750px;
+    margin:auto;
 }
 .voice-box select {
     padding:12px;
@@ -349,7 +353,6 @@ footer {
     .avatar {
         width:210px;
         height:210px;
-        font-size:90px;
     }
 }
 </style>
@@ -376,7 +379,6 @@ footer {
 
 <main>
 
-<!-- HOME -->
 <section class="container hero" id="home">
 <div>
 <div class="tag">WELCOME TO MY DIGITAL WORLD</div>
@@ -396,37 +398,25 @@ and Manual Testing fundamentals.
 </p>
 
 <a class="btn" href="#projects">Explore My Work</a>
-<button class="btn" onclick="speakIntro()">
-    🎙️ Listen to My Introduction
-</button>
+<a class="btn btn-outline" href="#voice">🎙️ Listen to My Introduction</a>
 
-<button class="btn btn-outline" onclick="stopIntro()">
-    ⏹ Stop Voice
-</button>
-
-<p id="voiceStatus">Welcome! Click to hear my introduction.</p>
-   <a href="Resume.pdf" download>
-    Download Resume
-</a>
 <p>📍 Nellore, Andhra Pradesh | Open to Work</p>
+<p><a class="btn" href="Resume.pdf" download>⬇ Download Resume</a></p>
 </div>
 
 <div class="hero-card">
 <div class="avatar">
-    <img src="rajitha.jpg" alt="Rajitha Nalubothu"
-         style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+<img src="rajitha.jpg" alt="Rajitha Nalubothu">
 </div>
 <h3>Developer & QA Tester</h3>
 <p>Building websites. Testing quality. Learning every day.</p>
 </div>
 </section>
 
-<!-- ABOUT -->
 <section id="about">
 <div class="container">
 <h2 class="section-title">About Me</h2>
 <p class="section-sub">My journey in Web Development and Software Testing</p>
-
 <div class="grid">
 <div class="card">
 <h3>Who I Am</h3>
@@ -437,7 +427,6 @@ with 78%. I am interested in web development, software quality assurance
 and building useful applications.
 </p>
 </div>
-
 <div class="card">
 <h3>Internship – Optimus IT Solutions</h3>
 <p><b>Web Development Intern | April 2026 – August 2026</b></p>
@@ -450,26 +439,22 @@ billing modules, database operations and CRUD functionality.
 </div>
 </section>
 
-<!-- SKILLS -->
 <section id="skills">
 <div class="container">
 <h2 class="section-title">Technical Skills</h2>
 <p class="section-sub">Technologies and tools I have worked with</p>
-
 <div class="skills-grid">
 <div class="skill">
 <h3>💻 Web Development</h3>
 <span>PHP</span><span>MySQL</span><span>HTML5</span>
 <span>CSS3</span><span>JavaScript</span><span>Bootstrap 5</span>
 </div>
-
 <div class="skill">
 <h3>🧪 Software Testing</h3>
 <span>Manual Testing Basics</span><span>Test Cases</span>
 <span>Test Scenarios</span><span>Functional Testing Basics</span>
 <span>Bug Reporting Basics</span><span>SDLC / STLC</span>
 </div>
-
 <div class="skill">
 <h3>🛠 Tools & Programming</h3>
 <span>Git & GitHub</span><span>VS Code</span>
@@ -480,12 +465,10 @@ billing modules, database operations and CRUD functionality.
 </div>
 </section>
 
-<!-- TESTING -->
 <section id="testing">
 <div class="container">
 <h2 class="section-title">Software Testing Knowledge</h2>
 <p class="section-sub">My learning areas in Quality Assurance</p>
-
 <div class="grid">
 <div class="card">
 <h3>Manual Testing</h3>
@@ -497,7 +480,6 @@ billing modules, database operations and CRUD functionality.
 <li>Smoke and regression testing basics</li>
 </ul>
 </div>
-
 <div class="card">
 <h3>Software Quality Process</h3>
 <ul>
@@ -509,50 +491,41 @@ billing modules, database operations and CRUD functionality.
 </ul>
 </div>
 </div>
-
 <p class="section-sub" style="margin-top:20px">
 These are learning-level skills. I am continuously improving my practical testing knowledge.
 </p>
 </div>
 </section>
 
-<!-- PROJECTS -->
 <section id="projects">
 <div class="container">
 <h2 class="section-title">My Projects</h2>
 <p class="section-sub">Development and academic projects</p>
-
 <div class="grid">
 
 <div class="card">
 <div class="project-number">PROJECT 01 · WEB DEVELOPMENT</div>
 <h3>Jewellery Shop Management System</h3>
 <p><b>PHP, MySQL, HTML, CSS, Bootstrap, JavaScript</b></p>
-<p>
-A web application with product management, supplier details, purchases,
-sales, billing, stock management, login and CRUD operations.
-</p>
-<a class="project-link" href="https://github.com/rajithanalubothu/jewellery-shop-management-system" target="_blank">View on GitHub ↗</a>
+<p>A web application with product management, supplier details, purchases,
+sales, billing, stock management, login and CRUD operations.</p>
+<a class="project-link" href="https://github.com/rajithanalubothu/jewellery-shop-management-system" target="_blank" rel="noopener">View on GitHub ↗</a>
 </div>
 
 <div class="card">
 <div class="project-number">PROJECT 02 · DIGITAL DESIGN</div>
 <h3>32-bit Vedic Multiplier</h3>
 <p><b>Verilog HDL, Digital Design, Vivado</b></p>
-<p>
-Designed a high-speed 32-bit Vedic Multiplier using the
-Urdhva-Tiryakbhyam method as an academic ECE project.
-</p>
+<p>Designed a high-speed 32-bit Vedic Multiplier using the
+Urdhva-Tiryakbhyam method as an academic ECE project.</p>
 </div>
 
 <div class="card">
 <div class="project-number">PROJECT 03 · WEB DEVELOPMENT</div>
 <h3>Personal Portfolio Website</h3>
 <p><b>HTML, CSS, JavaScript</b></p>
-<p>
-A responsive portfolio presenting my profile, development skills,
-testing knowledge, projects and contact details.
-</p>
+<p>A responsive portfolio presenting my profile, development skills,
+testing knowledge, projects and contact details.</p>
 <a class="project-link" href="#home">View Portfolio ↗</a>
 </div>
 
@@ -560,48 +533,39 @@ testing knowledge, projects and contact details.
 <div class="project-number">PROJECT 04 · PLANNED</div>
 <h3>Office Tools App</h3>
 <p><b>HTML, CSS, JavaScript</b></p>
-<p>
-A planned utility application combining a calculator, to-do list
-and expense tracker for everyday productivity.
-</p>
+<p>A planned utility application combining a calculator, to-do list
+and expense tracker for everyday productivity.</p>
 </div>
 
 <div class="card">
 <div class="project-number">PROJECT 05 · TESTING PRACTICE</div>
 <h3>Web Application Testing Practice</h3>
 <p><b>Manual Testing, Test Cases, Bug Reports</b></p>
-<p>
-Practice area for preparing test scenarios, test cases and bug reports
-for web application features. Add actual test documents here as you complete them.
-</p>
+<p>Practice area for preparing test scenarios, test cases and bug reports
+for web application features. Add actual test documents here as you complete them.</p>
 </div>
 
 </div>
 </div>
 </section>
 
-<!-- OFFICE -->
 <section id="office">
 <div class="container">
 <h2 class="section-title">Office Skills</h2>
 <p class="section-sub">MS Office and Data Entry Knowledge</p>
-
 <div class="grid">
 <div class="card">
 <h3>MS Excel</h3>
 <p>Data entry, formatting, basic formulas, VLOOKUP and Pivot Table fundamentals.</p>
 </div>
-
 <div class="card">
 <h3>MS Word</h3>
 <p>Resume creation, letters, application forms, table creation and document formatting.</p>
 </div>
-
 <div class="card">
 <h3>Typing & Data Entry</h3>
 <p>Typing speed: 30 WPM. Email handling, simple presentations and data management.</p>
 </div>
-
 <div class="card">
 <h3>Communication</h3>
 <p>Telugu and English communication. Interested in learning and teamwork.</p>
@@ -610,13 +574,30 @@ for web application features. Add actual test documents here as you complete the
 </div>
 </section>
 
+<section id="voice">
+<div class="container">
+<h2 class="section-title">Voice Introduction</h2>
+<p class="section-sub">Listen to my professional introduction</p>
+<div class="card voice-box">
+<p>Select a voice and click Listen to hear my introduction.</p>
+<select id="voiceSelect" aria-label="Choose introduction voice">
+<option value="">Loading voices...</option>
+</select>
+<div>
+<button type="button" onclick="speakIntro()">🎙️ Listen</button>
+<button type="button" onclick="pauseIntro()">⏸ Pause</button>
+<button type="button" onclick="resumeIntro()">▶ Resume</button>
+<button type="button" onclick="stopIntro()">⏹ Stop</button>
+</div>
+<p id="voiceStatus" role="status" aria-live="polite">Loading available voices...</p>
+</div>
+</div>
+</section>
 
-<!-- FAQ ASSISTANT -->
 <section id="ai">
 <div class="container">
 <h2 class="section-title">Ask My Portfolio Assistant</h2>
 <p class="section-sub">Ask about my skills, education, projects and experience</p>
-
 <div class="chatbox">
 <div class="chat-messages" id="messages">
 <div class="message bot">
@@ -625,28 +606,24 @@ Ask me about her Web Development, Software Testing,
 education, internship or projects.
 </div>
 </div>
-
 <div class="chat-form">
-<input id="question" type="text" placeholder="Ask something about Rajitha...">
-<button onclick="sendMessage()">Send</button>
+<input id="question" type="text" placeholder="Ask something about Rajitha..." aria-label="Ask a question">
+<button type="button" onclick="sendMessage()">Send</button>
 </div>
 </div>
 </div>
 </section>
 
-<!-- CONTACT -->
 <section id="contact">
 <div class="container contact">
 <h2 class="section-title">Let's Work Together</h2>
 <p class="section-sub">Open to Web Developer and QA Tester opportunities</p>
-
 <p>📍 Nellore, Andhra Pradesh, India</p>
-
 <div class="contact-links">
 <a href="mailto:rajithanalubothu@gmail.com">✉ Email Me</a>
 <a href="https://github.com/rajithanalubothu" target="_blank" rel="noopener">GitHub</a>
 <a href="https://www.linkedin.com/in/nalubothurajitha/" target="_blank" rel="noopener">LinkedIn</a>
-<a href="resume.pdf" download>⬇ Download Resume</a>
+<a href="Resume.pdf" download>⬇ Download Resume</a>
 </div>
 </div>
 </section>
@@ -658,155 +635,156 @@ education, internship or projects.
 </footer>
 
 <script>
-/* ==============================
-   PERSONAL VOICE INTRODUCTION
-============================== */
+"use strict";
+
+/* VOICE INTRODUCTION */
 
 const intro = `
 Hello everyone! Welcome to my professional portfolio.
-
 My name is Rajitha Nalubothu.
-
 I am a 2026 B.Tech graduate in Electronics and Communication Engineering
-from Sree Venkateswara College of Engineering, Nellore,
-with 78 percent.
-
+from Sree Venkateswara College of Engineering, Nellore, with 78 percent.
 I am passionate about Web Development and Software Testing.
-
-I have hands-on experience with PHP, MySQL, HTML, CSS,
-JavaScript and Bootstrap.
-
+I have hands-on experience with PHP, MySQL, HTML, CSS, JavaScript and Bootstrap.
 I completed my Web Development Internship at Optimus IT Solutions.
 During my internship, I worked on web application development,
 database operations and a Jewellery Shop Management System.
-
-I have knowledge of Manual Testing fundamentals,
-test case preparation, test scenarios, functional testing,
-bug reporting basics and SQL.
-
-I also completed an academic project on a 32-bit Vedic Multiplier
-using Verilog HDL.
-
-My goal is to start my career as a Junior Web Developer
-or QA Tester, contribute to a good team
-and continuously improve my technical skills.
-
+I have knowledge of Manual Testing fundamentals, test case preparation,
+test scenarios, functional testing, bug reporting basics and SQL.
+I also completed an academic project on a 32-bit Vedic Multiplier using Verilog HDL.
+My goal is to start my career as a Junior Web Developer or QA Tester,
+contribute to a good team and continuously improve my technical skills.
 Thank you for visiting my portfolio.
 I look forward to connecting with you.
 `;
 
 let availableVoices = [];
 
+const voiceSelect = document.getElementById("voiceSelect");
+const voiceStatus = document.getElementById("voiceStatus");
+
 function loadVoices() {
+    if (!("speechSynthesis" in window)) return;
+
     availableVoices = window.speechSynthesis.getVoices();
 
-    const select = document.getElementById("voiceSelect");
-    select.innerHTML = "";
+    if (!voiceSelect) return;
+
+    const previousValue = voiceSelect.value;
+    voiceSelect.innerHTML = "";
 
     if (availableVoices.length === 0) {
         const option = document.createElement("option");
-        option.textContent = "No voices available";
-        select.appendChild(option);
+        option.value = "";
+        option.textContent = "Browser voices are loading...";
+        voiceSelect.appendChild(option);
         return;
     }
 
     availableVoices.forEach((voice, index) => {
         const option = document.createElement("option");
-        option.value = index;
+        option.value = String(index);
         option.textContent = voice.name + " (" + voice.lang + ")";
-        select.appendChild(option);
+        voiceSelect.appendChild(option);
     });
 
-    // Prefer an available English female-sounding voice
+    if (previousValue !== "" && availableVoices[Number(previousValue)]) {
+        voiceSelect.value = previousValue;
+        return;
+    }
+
     const preferred = availableVoices.findIndex(voice =>
-        /zira|heera|female|aria|jenny|samantha/i.test(voice.name) &&
+        /heera|zira|aria|jenny|samantha/i.test(voice.name) &&
+        voice.lang.toLowerCase().startsWith("en")
+    );
+
+    const english = availableVoices.findIndex(voice =>
         voice.lang.toLowerCase().startsWith("en")
     );
 
     if (preferred >= 0) {
-        select.value = preferred;
-    } else {
-        const english = availableVoices.findIndex(voice =>
-            voice.lang.toLowerCase().startsWith("en")
-        );
-
-        if (english >= 0) {
-            select.value = english;
-        }
+        voiceSelect.value = String(preferred);
+    } else if (english >= 0) {
+        voiceSelect.value = String(english);
     }
-}
 
-if ("speechSynthesis" in window) {
-    window.speechSynthesis.onvoiceschanged = loadVoices;
-    loadVoices();
-} else {
-    document.getElementById("voiceStatus").textContent =
-        "Your browser does not support voice playback.";
+    voiceStatus.textContent = "Voices ready. Click Listen to start.";
 }
 
 function speakIntro() {
-    if (!("speechSynthesis" in window)) return;
-
-    window.speechSynthesis.cancel();
-
-    availableVoices = window.speechSynthesis.getVoices();
-
-    const speech = new SpeechSynthesisUtterance(intro);
-    const selected = document.getElementById("voiceSelect").value;
-
-    if (selected !== "" && availableVoices[selected]) {
-        speech.voice = availableVoices[selected];
+    if (!("speechSynthesis" in window)) {
+        voiceStatus.textContent = "Sorry, your browser does not support voice playback.";
+        return;
     }
 
-    speech.lang = speech.voice ? speech.voice.lang : "en-US";
-    speech.rate = 0.88;
-    speech.pitch = 1.08;
+    loadVoices();
+
+    const synth = window.speechSynthesis;
+
+    synth.cancel();
+
+    const speech = new SpeechSynthesisUtterance(intro);
+    const selectedIndex = Number(voiceSelect.value);
+
+    if (voiceSelect.value !== "" && availableVoices[selectedIndex]) {
+        speech.voice = availableVoices[selectedIndex];
+        speech.lang = speech.voice.lang;
+    } else {
+        speech.lang = "en-US";
+    }
+
+    speech.rate = 0.9;
+    speech.pitch = 1.05;
     speech.volume = 1;
 
     speech.onstart = function() {
-        document.getElementById("voiceStatus").textContent =
-            "Playing Rajitha's introduction...";
+        voiceStatus.textContent = "Playing Rajitha's introduction...";
     };
 
     speech.onend = function() {
-        document.getElementById("voiceStatus").textContent =
-            "Introduction completed. Thank you for listening!";
+        voiceStatus.textContent = "Introduction completed. Thank you for listening!";
     };
 
     speech.onerror = function(event) {
-        document.getElementById("voiceStatus").textContent =
-            "Voice error: " + event.error;
+        voiceStatus.textContent = "Voice playback error: " + event.error + ". Please try again.";
     };
 
-    window.speechSynthesis.speak(speech);
+    synth.speak(speech);
 }
 
 function pauseIntro() {
-    if (window.speechSynthesis.speaking) {
+    if (!("speechSynthesis" in window)) return;
+
+    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
         window.speechSynthesis.pause();
-        document.getElementById("voiceStatus").textContent =
-            "Introduction paused.";
+        voiceStatus.textContent = "Introduction paused.";
     }
 }
 
 function resumeIntro() {
+    if (!("speechSynthesis" in window)) return;
+
     if (window.speechSynthesis.paused) {
         window.speechSynthesis.resume();
-        document.getElementById("voiceStatus").textContent =
-            "Introduction resumed.";
+        voiceStatus.textContent = "Introduction resumed.";
     }
 }
 
 function stopIntro() {
+    if (!("speechSynthesis" in window)) return;
+
     window.speechSynthesis.cancel();
-    document.getElementById("voiceStatus").textContent =
-        "Introduction stopped.";
+    voiceStatus.textContent = "Introduction stopped.";
 }
 
-/* ==============================
-   PORTFOLIO FAQ ASSISTANT
-   This is a predefined FAQ, not a live AI API.
-============================== */
+if ("speechSynthesis" in window) {
+    loadVoices();
+    window.speechSynthesis.onvoiceschanged = loadVoices;
+} else {
+    voiceStatus.textContent = "Your browser does not support voice playback.";
+}
+
+/* PORTFOLIO FAQ ASSISTANT */
 
 const answers = [
     {
@@ -826,7 +804,7 @@ const answers = [
         reply:"Her main web development project is the Jewellery Shop Management System, built using PHP, MySQL, HTML, CSS, Bootstrap and JavaScript. It includes product management, billing, purchases, sales and stock management."
     },
     {
-        keywords:["internship","experience","opt imus","company"],
+        keywords:["internship","experience","optimus","company"],
         reply:"Rajitha completed a Web Development Internship at Optimus IT Solutions from April 2026 to August 2026."
     },
     {
@@ -838,7 +816,7 @@ const answers = [
         reply:"Rajitha is looking for entry-level opportunities as a Junior Web Developer or QA Tester."
     },
     {
-        keywords:["ved ic","multiplier","verilog","academic"],
+        keywords:["vedic","multiplier","verilog","academic"],
         reply:"Rajitha's academic project was a 32-bit Vedic Multiplier using Verilog HDL and Vivado."
     },
     {
@@ -856,8 +834,6 @@ function addMessage(text, type) {
 
     messages.appendChild(div);
     messages.scrollTop = messages.scrollHeight;
-
-    return div;
 }
 
 function sendMessage() {
@@ -879,9 +855,7 @@ function sendMessage() {
         ? match.reply
         : "Thank you for your question! You can ask me about Rajitha's education, technical skills, internship, projects, Manual Testing or career goals.";
 
-    setTimeout(() => {
-        addMessage(reply, "bot");
-    }, 350);
+    setTimeout(() => addMessage(reply, "bot"), 350);
 }
 
 document.getElementById("question").addEventListener("keydown", function(event) {
