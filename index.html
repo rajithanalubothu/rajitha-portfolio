@@ -496,17 +496,21 @@ and Manual Testing fundamentals.
 
 
 
-<h3>🎙️ Listen to My Introduction</h3>
-
-<select id="voiceSelect">
-<option value="">Loading English Voices...</option>
-</select>
+<!-- VOICE INTRODUCTION IN HOME -->
 
 <div class="hero-voice">
     <h3>🎙️ Listen to My Introduction</h3>
 
-    <button onclick="speakIntro()">▶ Listen</button>
-    <button onclick="stopIntro()">⏹ Stop</button>
+    <select id="voiceSelect">
+        <option value="">Loading English Voices...</option>
+    </select>
+
+    <div class="voice-buttons">
+        <button type="button" onclick="speakIntro()">▶ Listen</button>
+        <button type="button" onclick="pauseIntro()">⏸ Pause</button>
+        <button type="button" onclick="resumeIntro()">▶ Resume</button>
+        <button type="button" onclick="stopIntro()">⏹ Stop</button>
+    </div>
 
     <p id="voiceStatus">Ready to introduce myself.</p>
 </div>
@@ -518,7 +522,7 @@ and Manual Testing fundamentals.
 <p>📍 Nellore, Andhra Pradesh | Open to Work</p>
 
 <p>
-<a class="btn" href="resume.pdf" download>⬇ Download Resume</a>
+<a class="btn" href="Resume.pdf" download>⬇ Download Resume</a>
 </p>
 
 </div>
